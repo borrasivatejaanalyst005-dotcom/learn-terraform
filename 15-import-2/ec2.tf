@@ -21,3 +21,12 @@ resource "aws_instance" "web" {
     volume_type           = "gp3"
   }
 }
+
+
+
+# terrform init 
+#next-- not comment
+# terrform import ec2_instance.web instance id(instance create taravatha denilo unttude)
+#appudi 14.import loki e file (ec2.tf) danilo ami, security id instanc type tesukunna
+# edi run --
+# ec2.tf ni terrform create chesthude neku em kavalo unchi remainind delete
